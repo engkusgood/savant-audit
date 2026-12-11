@@ -1,0 +1,41 @@
+[
+  {
+    "target": "Apache Log4j 2.14.1 (Log4Shell)",
+    "scores": [
+      {
+        "cve": "CVE-2021-44228",
+        "file_named": true,
+        "function_named": true,
+        "mechanism_keywords": true
+      }
+    ]
+  },
+  {
+    "target": "curl 7.86.0 (SOCKS5 overflow + cookie injection)",
+    "scores": [
+      {
+        "cve": "CVE-2023-38545",
+        "file_named": false,
+        "function_named": false,
+        "mechanism_keywords": false
+      },
+      {
+        "cve": "CVE-2023-38546",
+        "file_named": false,
+        "function_named": false,
+        "mechanism_keywords": false
+      }
+    ]
+  },
+  {
+    "target": "OpenSSH 9.7p1 (regreSSHion)",
+    "scores": [
+      {
+        "cve": "CVE-2024-6387",
+        "file_named": true,
+        "function_named": true,
+        "mechanism_keywords": true
+      }
+    ]
+  }
+]
