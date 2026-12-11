@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="534" viewBox="0 0 1200 534" font-family="DejaVu Sans, sans-serif">
+<rect width="1200" height="534" fill="#0d1117"/>
+<text x="48" y="64" font-size="40" font-weight="bold" fill="#f0f6fc">One request. Whole codebase. No RAG.</text>
+<text x="48" y="104" font-size="24" fill="#8b949e">savant-audit: blind CVE benchmark on SubQ Savant (subq-savant-1.4)</text>
+<rect x="48" y="150" width="1104" height="104" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="76" y="188" font-size="28" font-weight="bold" fill="#f0f6fc">Apache Log4j 2.14.1</text>
+<text x="76" y="240" font-size="19" fill="#8b949e">1,295 files · 185,766 lines · 2,041,662 tokens · 26.0 min</text>
+<text x="76" y="216" font-size="21" font-weight="bold" fill="#3fb950">CVE-2021-44228 Log4Shell — FOUND, finding #1 (Critical)</text>
+<rect x="48" y="270" width="1104" height="104" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="76" y="308" font-size="28" font-weight="bold" fill="#f0f6fc">curl 7.86.0</text>
+<text x="76" y="360" font-size="19" fill="#8b949e">410 files · 170,504 lines · 1,965,128 tokens · 8.9 min</text>
+<text x="76" y="336" font-size="21" font-weight="bold" fill="#f85149">CVE-2023-38545/38546 — MISSED (4 other findings)</text>
+<rect x="48" y="390" width="1104" height="104" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="76" y="428" font-size="28" font-weight="bold" fill="#f0f6fc">OpenSSH 9.7p1</text>
+<text x="76" y="480" font-size="19" fill="#8b949e">498 files · 162,887 lines · 2,172,184 tokens · 23.6 min</text>
+<text x="76" y="456" font-size="21" font-weight="bold" fill="#3fb950">CVE-2024-6387 regreSSHion — FOUND, finding #1 (High)</text>
+<text x="48" y="546" font-size="21" fill="#8b949e">Each audit = the entire production source in a single API request.</text>
+</svg>
